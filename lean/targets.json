@@ -9,5 +9,33 @@
   "harness_revision": "e23bd358a985e46c85333ec5d51cdba90b7c58e2",
   "repository": "lean4human/L4H-20261208-081219-55F5-Hooshmand324iiiFixedBasePowersStableIndex",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "Prove or disprove that $A[k]$ is index stable in $(\\mathbb{Z},+)$ with index $\\aleph_0$. Equivalently, every additive subfactor $B$ of $\\mathbb{Z}$ relative to $A[k]$ is countably infinite.",
+          "title": "Hooshmand’s Problem 3.24(iii) on index stability of powers of a fixed positive integer",
+          "value": "The conclusion determines the common cardinality of all inclusion-maximal packings by translates of a fixed positive integer base’s powers."
+        },
+        "zh": {
+          "statement": "证明或否证下列命题。$A[k]$ 在 $(\\mathbb{Z},+)$ 中指标稳定，且指标为 $\\aleph_0$。等价地，$\\mathbb{Z}$ 中关于 $A[k]$ 的每个加法子因子 $B$ 都是可数无限集。",
+          "title": "Hooshmand 问题 3.24(iii) 关于固定正整数底数幂集的指标稳定性",
+          "value": "这一命题确定了固定正整数底数的幂集在整数中的所有按包含关系极大的平移装填所共有的基数。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Mohammad Hadi Hooshmand"
+        ],
+        "locator": "arXiv:2604.08724v1, §3.1, Problem 3.24(iii), p. 24. Lemma 3.23 (p. 23) defines A[k]. Section 1 (p. 1) and Definition 1.2 (p. 4) define subfactors and index stability.",
+        "path": "README.md",
+        "prior_credit": "Mohammad Hadi Hooshmand poses the question in Problem 3.24(iii). Example 3.16 (p. 21) in the same version already covers the positive bases. For k ≥ 3, use Theorem 3.14 on the powers indexed starting with k⁰. For k = 2, Example 3.16 proves that A[2] − A[2] has unbounded gaps and Corollary 3.13 gives the index. For k = 1, the power set is a singleton and the covering property in (1) forces the subfactor to equal ℤ.",
+        "revision": "833ca5504f944c696b7cc1fbfe6d4071df22bf44",
+        "sha256": "58732c5de0fa2874d08f805c4c2f58559fda60a302c1f95897dbfbdcd5add86f"
+      },
+      "state": "preparing",
+      "target_digest": "23c27c609cfc082857f2d97519cc8af1c385c58591acbdd140309a315def3ce9"
+    }
+  }
 }
