@@ -24,6 +24,30 @@
           "value": "这一命题确定了固定正整数底数的幂集在整数中的所有按包含关系极大的平移装填所共有的基数。"
         }
       },
+      "review": {
+        "boundary_cases": "Exponent zero contributes 1 for every base. When k = 1, the power set is {1}, and inclusion maximality of disjoint singleton translates gives B = ℤ.",
+        "correspondence": {
+          "conclusion": "Nonempty (B ≃ ℕ) expresses countable infinity. Left and right subfactors coincide in ℤ. The nonempty spectrum of subfactor sizes has infimum and supremum both ℵ₀ exactly when every size is ℵ₀, as required by Definition 1.2.",
+          "correspondence": "Both published languages and the frozen Lean target state the same affirmative proposition. The source asks for a proof or disproof of that full positive-base proposition.",
+          "definitions": "The power set is the range of integer-valued powers with natural exponents. Section 1 defines a subfactor by inclusion-maximal direct sum. Disjoint translates for distinct centers, together with injectivity of translation at each fixed center, give precisely uniqueness of the representation a + b.",
+          "hypotheses": "The base k is positive, the ambient group is (ℤ,+), and B is any inclusion-maximal packing of translates of A[k].",
+          "reviewer": "site-review-Kzq3uf9hjYC-knz5yB0W8s5RFVW2vstDG1GznlxetQE",
+          "scope": "This entry covers the positive-base question in the opening of Problem 3.24. The last sentence of (iii) mentions a wider domain of arbitrary integer bases. Part (i) uses A(k), the fixed-exponent set, and part (ii) concerns iterated differences.",
+          "source_statement": "arXiv:2604.08724v1, §3.1, Problem 3.24(iii), p. 24. The opening of the problem fixes a positive integer k, and Lemma 3.23 defines A[k], both on p. 23."
+        },
+        "dependencies": "Section 1, equation (1), Definition 1.2 and Lemma 3.23 give the paper definitions. The target imports only Mathlib.Basic.Denumerable, Mathlib.Data.Set.Pairwise.Basic and Mathlib.Order.Minimal.",
+        "domains": "The additive group ℤ, any positive integer base, natural exponents including zero, and arbitrary integer subsets of centers.",
+        "evidence": {
+          "audit_sha256": "7de571e132a923d62f4ec6053bf1891d0b063c7a27aa719d229b3d98b7f2011d",
+          "owner_pull_request": 1,
+          "proposal_sha256": "225d80cb5c3731690bdc94beb174cc8c586631611f121f012ad8e3ea801df92c"
+        },
+        "nonvacuity": "Section 1 of the paper states existence. The empty center set is a packing, and the union of any chain of packings is a packing because each pair of centers lies together in one chain member. Zorn's lemma gives a maximal packing for every k.",
+        "preparer": "site-publication-833ca5504f944c696b7cc1fbfe6d4071df22bf44",
+        "reviewer": "site-review-Kzq3uf9hjYC-knz5yB0W8s5RFVW2vstDG1GznlxetQE",
+        "source_sha256": "58732c5de0fa2874d08f805c4c2f58559fda60a302c1f95897dbfbdcd5add86f",
+        "target_digest": "23c27c609cfc082857f2d97519cc8af1c385c58591acbdd140309a315def3ce9"
+      },
       "source": {
         "authors": [
           "Mohammad Hadi Hooshmand"
@@ -34,7 +58,7 @@
         "revision": "833ca5504f944c696b7cc1fbfe6d4071df22bf44",
         "sha256": "58732c5de0fa2874d08f805c4c2f58559fda60a302c1f95897dbfbdcd5add86f"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "23c27c609cfc082857f2d97519cc8af1c385c58591acbdd140309a315def3ce9"
     }
   }
