@@ -1,0 +1,49 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Exponent zero contributes 1 for every base. When k = 1, the power set is {1}, and inclusion maximality of disjoint singleton translates gives B = ℤ.",
+      "clause": "positive-base-and-powers",
+      "conclusion": "The range is A[k] of Lemma 3.23.",
+      "definitions": "Hooshmand324iii.powers is the set of integer values (k : ℤ)^n.",
+      "dependencies": "Lemma 3.23 and Problem 3.24, p. 23.",
+      "hypotheses": "The quantifier has hypothesis 0 < k, matching the common opening of Problem 3.24.",
+      "nonvacuity": "A[k] contains 1, and k = 1 is allowed.",
+      "quantifiers": "For each positive natural number k, independently of B. Exponents range through all natural numbers.",
+      "scope_and_credit": "This entry covers the positive-base question in the opening of Problem 3.24. The last sentence of (iii) mentions a wider domain of arbitrary integer bases. Part (i) uses A(k), the fixed-exponent set, and part (ii) concerns iterated differences.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Exponent zero contributes 1 for every base. When k = 1, the power set is {1}, and inclusion maximality of disjoint singleton translates gives B = ℤ.",
+      "clause": "inclusion-maximal-packing",
+      "conclusion": "With injectivity of addition by a fixed b, the packing property and maximality identify exactly the additive subfactors.",
+      "definitions": "The image under a ↦ a + b defines the translate. The predicate uses Set.PairwiseDisjoint and the subset order.",
+      "dependencies": "Section 1, p. 1, and the definitions of Maximal and Set.PairwiseDisjoint in Mathlib.",
+      "hypotheses": "B itself satisfies pairwise disjointness, and any containing packing C satisfies C ⊆ B.",
+      "nonvacuity": "Section 1 of the paper states existence. The empty center set is a packing, and the union of any chain of packings is a packing because each pair of centers lies together in one chain member. Zorn's lemma gives a maximal packing for every k.",
+      "quantifiers": "Every subset B of ℤ is considered. The pairwise condition ranges over distinct b, b′ in B. Maximality compares B to every packing containing it.",
+      "scope_and_credit": "This is Hooshmand's inclusion-maximal directness condition specialized to additive integers.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Exponent zero contributes 1 for every base. When k = 1, the power set is {1}, and inclusion maximality of disjoint singleton translates gives B = ℤ.",
+      "clause": "countably-infinite-index",
+      "conclusion": "The infimum and supremum of their cardinalities both equal ℵ₀ exactly when all the cardinalities equal ℵ₀.",
+      "definitions": "B is the subtype of integers in the center set. A bijection from B to ℕ gives cardinality ℵ₀.",
+      "dependencies": "Definition 1.2 on p. 4, Corollary 3.13 on p. 20 and Example 3.16 on p. 21.",
+      "hypotheses": "Commutativity identifies the left and right subfactors, and the collection of subfactors is nonempty.",
+      "nonvacuity": "Section 1 of the paper states existence. The empty center set is a packing, and the union of any chain of packings is a packing because each pair of centers lies together in one chain member. Zorn's lemma gives a maximal packing for every k.",
+      "quantifiers": "Every inclusion-maximal B for each positive base k has the same prescribed cardinality.",
+      "scope_and_credit": "Mohammad Hadi Hooshmand posed Problem 3.24(iii) and established the positive-base result in Example 3.16 of arXiv:2604.08724v1. For k ≥ 3, apply Theorem 3.14. For k = 2, Example 3.16 proves unbounded power-difference gaps and Corollary 3.13 gives the index. For k = 1, singleton coverage follows from (1).",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "225d80cb5c3731690bdc94beb174cc8c586631611f121f012ad8e3ea801df92c",
+  "repository": "lean4human/L4H-20261208-081219-55F5-Hooshmand324iiiFixedBasePowersStableIndex",
+  "reviewer_operation": "site-review-Kzq3uf9hjYC-knz5yB0W8s5RFVW2vstDG1GznlxetQE",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The problem opening and Lemma 3.23 fix the domain and power set. Section 1 and Definition 1.2 reduce the positive-base question precisely to the cardinalities of the nonempty class of maximal disjoint-translate packings. The frozen manuscript and Lean file contain each clause. Mohammad Hadi Hooshmand posed Problem 3.24(iii) and established the positive-base result in Example 3.16 of arXiv:2604.08724v1. For k ≥ 3, apply Theorem 3.14. For k = 2, Example 3.16 proves unbounded power-difference gaps and Corollary 3.13 gives the index. For k = 1, singleton coverage follows from (1).",
+  "source_digest": "58732c5de0fa2874d08f805c4c2f58559fda60a302c1f95897dbfbdcd5add86f",
+  "target_id": "proposition"
+}
